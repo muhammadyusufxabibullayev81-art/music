@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MusicFlow — Your Music Universe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://png.pngtree.com/png-clipart/20221006/original/pngtree-music-notes--musical-design-png-image_8660682.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="header">
+        <a href="#" class="logo">MUSIC<span>FLOW</span><i>.</i></a>
+
+        <nav class="navigation">
+            <a href="#home">Home</a>
+            <a href="#music">Music</a>
+            <a href="#about">About</a>
+            <a href="#genres">Genres</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="favorite-header" id="favoriteHeader">
+                <span class="heart-icon">♥</span>
+                <span class="favorite-count" id="favoriteCount">0</span>
+            </button>
+            <button class="menu-button" id="menuButton">☰</button>
+        </div>
+
+        <div class="favorites-panel" id="favoritesPanel">
+            <div class="favorites-top">
+                <h3>Your Favorites</h3>
+                <button id="closeFavorites">×</button>
+            </div>
+            <div id="favoritesList" class="favorites-list">
+                <p class="empty-favorites">Hozircha sevimli qo‘shiqlar yo‘q.</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-label">
+                    <span class="live-dot"></span>
+                    YOUR PERSONAL MUSIC WORLD
+                </div>
+
+                <h1>Music is<br>your <span>universe.</span></h1>
+
+                <p>
+                    Discover your favorite songs, enjoy beautiful music videos
+                    and create your own world of sound.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#music" class="primary-button">Explore Music <span>↗</span></a>
+                    <a href="#about" class="secondary-button">Discover More</a>
+                </div>
+
+                <div class="hero-numbers">
+                    <div>
+                        <h3>06</h3>
+                        <span>Popular Songs</span>
+                    </div>
+                    <div>
+                        <h3>02</h3>
+                        <span>Languages</span>
+                    </div>
+                    <div>
+                        <h3>∞</h3>
+                        <span>Music Feeling</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="music-disc">
+                    <div class="disc-line"></div>
+                    <div class="disc-center">
+                        <span>MF</span>
+                    </div>
+                </div>
+                <div class="floating-note note-one">♫</div>
+                <div class="floating-note note-two">♪</div>
+                <div class="floating-card">
+                    <span class="equalizer">▮ ▮ ▮ ▮ ▮</span>
+                    <div>
+                        <strong>Feel the rhythm</strong>
+                        <small>Music everywhere</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="music-section" id="music">
+            <div class="section-top">
+                <div>
+                    <span class="section-label">LISTEN AND ENJOY</span>
+                    <h2>Popular <span>Tracks</span></h2>
+                    <p>Discover music that matches your mood.</p>
+                </div>
+                <div class="track-total">06 TRACKS <span>●</span></div>
+            </div>
+
+            <div class="music-toolbar">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="text" id="searchInput" placeholder="Search songs or artists...">
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="English">English</button>
+                    <button class="filter-btn" data-filter="Русский">Русский</button>
+                </div>
+            </div>
+
+            <div class="music-grid" id="musicGrid">
+
+                <article class="music-card" data-language="English" data-title="Moonlight XXXTentacion">
+                    <div class="video-frame">
+                        <iframe width="873" height="491" src="https://www.youtube.com/embed/lS82flCItrY?list=RDGX8Hg6kWQYI" title="JMSN - Love Me (Lyrics)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <span class="video-number">01</span>
+                        <button class="heart-button" aria-label="Sevimlilarga qo‘shish" data-id="moonlight">♡</button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-topline">
+                            <span class="language-tag english">ENGLISH</span>
+                            <span class="music-type">HIP-HOP</span>
+                        </div>
+                        <h3>Love Me</h3>
+                        <p class="artist">JMSN</p>
+                        <div class="card-bottom">
+                            <span class="song-description">Melodic rap · 2018</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="music-card" data-language="Русский" data-title="Баллада Xcho">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/IRc9icwKxrc" title="Баллада" allowfullscreen loading="lazy"></iframe>
+                        <span class="video-number">02</span>
+                        <button class="heart-button" aria-label="Sevimlilarga qo‘shish" data-id="ballada">♡</button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-topline">
+                            <span class="language-tag russian">РУССКИЙ</span>
+                        </div>
+                        <h3>Баллада</h3>
+                        <p class="artist">Xcho</p>
+                        <div class="card-bottom">
+                            <span class="song-description">Russian pop · Music</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="music-card" data-language="English" data-title="Blinding Lights The Weeknd">
+                    <div class="video-frame">
+                        <iframe width="873" height="491" src="https://www.youtube.com/embed/08WiUcJmnZc?list=RD08WiUcJmnZc" title="The Neighbourhood - Sweater Weather (Lyrics)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <span class="video-number">03</span>
+                        <button class="heart-button" aria-label="Sevimlilarga qo‘shish" data-id="blinding">♡</button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-topline">
+                            <span class="language-tag english">ENGLISH</span>
+                            <span class="music-type">SYNTH-POP</span>
+                        </div>
+                        <h3>SWEATER WEATHER</h3>
+                        <p class="artist">The Weeknd</p>
+                        <div class="card-bottom">
+                            <span class="song-description">Synth-pop · 2019</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="music-card" data-language="English" data-title="Believer Imagine Dragons">
+                    <div class="video-frame">
+                        <iframe width="873" height="491" src="https://www.youtube.com/embed/vDAwpy5HZBY?list=RDGMEMQ1dJ7wXfLlqCjwV0xfSNbA" title="Tohir Sodiqov – Esingdami seni qish kunlari | Lyrics / Текст" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <span class="video-number">04</span>
+                        <button class="heart-button" aria-label="Sevimlilarga qo‘shish" data-id="believer">♡</button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-topline">
+                            <span class="language-tag english">O'ZBEK</span>
+                        </div>
+                        <h3>Esingdami seni qish kunlari</h3>
+                        <p class="artist">Tohir Sodiqov</p>
+                        <div class="card-bottom">
+                            <span class="song-description">Alternative rock · 2017</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="music-card" data-language="English" data-title="Billie Jean Michael Jackson">
+                    <div class="video-frame">
+                        <iframe width="873" height="491" src="https://www.youtube.com/embed/QRidtXn0u7k?list=RDQRidtXn0u7k" title="Billie Jean - Michael Jackson (Lyrics)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <span class="video-number">05</span>
+                        <button class="heart-button" aria-label="Sevimlilarga qo‘shish" data-id="billie">♡</button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-topline">
+                            <span class="language-tag english">ENGLISH</span>
+                            <span class="music-type">POP</span>
+                        </div>
+                        <h3>Billie Jean</h3>
+                        <p class="artist">Michael Jackson</p>
+                        <div class="card-bottom">
+                            <span class="song-description">Pop · 1983</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="music-card" data-language="Русский" data-title="Малый повзрослел Макс Корж">
+                    <div class="video-frame">
+                        <iframe width="873" height="491" src="https://www.youtube.com/embed/76f5KXQCa2M?list=RDGMEMQ1dJ7wXfLlqCjwV0xfSNbA" title="Tohir Sodiqov – Axir Sen O&#39;sha | Lyrics / Текст" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <span class="video-number">06</span>
+                        <button class="heart-button" aria-label="Sevimlilarga qo‘shish" data-id="korzh">♡</button>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-topline">
+                            <span class="language-tag russian">O'ZBEK</span>
+                        </div>
+                        <h3>Axir Sen O'sha </h3>
+                        <p class="artist">Tohir Sodiqov</p>
+                        <div class="card-bottom">
+                            <span class="song-description">Russian hip-hop · Music</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="no-results" id="noResults">
+                <span>♪</span>
+                <h3>No music found</h3>
+                <p>Try another song or artist name.</p>
+            </div>
+        </section>
+
+        <section class="genres-section" id="genres">
+            <div class="section-top">
+                <div>
+                    <span class="section-label">EXPLORE SOUNDS</span>
+                    <h2>Music <span>Genres</span></h2>
+                    <p>Different sounds, different emotions.</p>
+                </div>
+            </div>
+
+            <div class="genre-grid">
+                <div class="genre-card genre-purple">
+                    <span class="genre-icon">♫</span>
+                    <h3>Hip-Hop</h3>
+                    <p>Rhythm, flow and energy.</p>
+                    <span class="genre-index">01</span>
+                </div>
+                <div class="genre-card genre-blue">
+                    <span class="genre-icon">♪</span>
+                    <h3>Pop Music</h3>
+                    <p>Sounds everyone remembers.</p>
+                    <span class="genre-index">02</span>
+                </div>
+                <div class="genre-card genre-orange">
+                    <span class="genre-icon">♬</span>
+                    <h3>Rock</h3>
+                    <p>Powerful sounds and emotions.</p>
+                    <span class="genre-index">03</span>
+                </div>
+                <div class="genre-card genre-pink">
+                    <span class="genre-icon">♫</span>
+                    <h3>Synth-Pop</h3>
+                    <p>Electronic and modern vibes.</p>
+                    <span class="genre-index">04</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-visual">
+                <div class="about-circle">
+                    <span>♪</span>
+                </div>
+                <div class="about-small-card">
+                    <span>♫</span>
+                    <div>
+                        <strong>MusicFlow</strong>
+                        <small>Feel every beat</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-label">ABOUT MUSICFLOW</span>
+                <h2>More than<br>just <span>music.</span></h2>
+                <p>
+                    MusicFlow is a place where music meets emotions.
+                    Discover different artists, explore different languages
+                    and enjoy your favorite tracks in one beautiful space.
+                </p>
+
+                <div class="about-features">
+                    <div>
+                        <span>✦</span>
+                        <p>Beautiful music collection</p>
+                    </div>
+                    <div>
+                        <span>✦</span>
+                        <p>Save your favorite tracks</p>
+                    </div>
+                    <div>
+                        <span>✦</span>
+                        <p>English and Russian songs</p>
+                    </div>
+                </div>
+
+                <a href="#music" class="primary-button">Explore Collection ↗</a>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <span class="quote-symbol">“</span>
+            <h2>Where words fail,<br><span>music speaks.</span></h2>
+            <p>Let the rhythm tell your story.</p>
+            <div class="quote-line"></div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-main">
+            <div>
+                <a href="#" class="logo">MUSIC<span>FLOW</span><i>.</i></a>
+                <p>Your personal music universe.<br>Feel every beat, enjoy every moment.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#home">Home</a>
+                <a href="#music">Music</a>
+                <a href="#genres">Genres</a>
+                <a href="#about">About</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Collection</h4>
+                <span>English Music</span>
+                <span>Русская музыка</span>
+                <span>Popular Tracks</span>
+                <span>Your Favorites</span>
+            </div>
+
+            <div class="footer-note">
+                <span class="section-label">MUSIC IS LIFE</span>
+                <h3>Stay in<br><span>the rhythm.</span></h3>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 MUSICFLOW. ALL RIGHTS RESERVED.</span>
+            <span>MADE FOR MUSIC LOVERS ♡</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
